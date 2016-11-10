@@ -1,1 +1,1 @@
-Welcome to the Pineapple wiki!
+## Home
