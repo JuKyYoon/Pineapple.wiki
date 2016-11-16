@@ -2,8 +2,8 @@
  * PineApple
 
 # 프로젝트
- * For Future
- * → 적성검사를 통해서 자신의 진로를 추천해주는 안드로이드 어플리케이션.
+ * BrainQuest
+ * → android application for testing iq
 
 # 팀원  
  * [윤주경](https://jukyyoon.github.io/)
